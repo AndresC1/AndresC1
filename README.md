@@ -1,16 +1,14 @@
-<div align="center">
-  <img src="./static/AndresC1.jpg" alt="Andrés Cornejo" width="200" height="200" />
+<img align="left" hspace="15" src="./static/AndresC1.jpg" alt="Andrés Cornejo" width="180" height="180" />
 
-  <h2>Andrés Alexander Cornejo Lira</h2>
-  <h4>Desarrollador web</h4>
+<h2>Andrés Alexander Cornejo Lira</h2>
 
-  <a href="https://github.com/AndresC1" target="_blank">
-    <img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://linkedin.com/in/andres-alexander-cornejo-lira-5b4b85167" target="_blank">
-    <img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
+<p>
+  <b>Desarrollador web</b><br />
+  <a href="https://github.com/AndresC1" target="_blank"><img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/andres-alexander-cornejo-lira-5b4b85167" target="_blank"><img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
+<br clear="left" />
 
 ---
 
